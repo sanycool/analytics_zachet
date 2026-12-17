@@ -1,0 +1,6 @@
+run_a,run_b,same_time,same_raw_key,anomaly_conflicts,changepoint_conflicts
+anomaly-free/anomaly-free.csv,other/5.csv,572,572,,
+other/10.csv,other/11.csv,21,21,0,0
+other/12.csv,other/13.csv,349,349,178,2
+other/2.csv,other/3.csv,120,120,0,0
+other/3.csv,other/4.csv,228,228,57,2
